@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0036-valid-sudoku](https://github.com/tanmaysehgal5577-cmyk/leatcode/tree/master/0036-valid-sudoku) |
 | [0066-plus-one](https://github.com/tanmaysehgal5577-cmyk/leatcode/tree/master/0066-plus-one) |
 | [0128-longest-consecutive-sequence](https://github.com/tanmaysehgal5577-cmyk/leatcode/tree/master/0128-longest-consecutive-sequence) |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/tanmaysehgal5577-cmyk/leatcode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0215-kth-largest-element-in-an-array](https://github.com/tanmaysehgal5577-cmyk/leatcode/tree/master/0215-kth-largest-element-in-an-array) |
 | [0217-contains-duplicate](https://github.com/tanmaysehgal5577-cmyk/leatcode/tree/master/0217-contains-duplicate) |
 | [0238-product-of-array-except-self](https://github.com/tanmaysehgal5577-cmyk/leatcode/tree/master/0238-product-of-array-except-self) |
@@ -28,6 +29,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/tanmaysehgal5577-cmyk/leatcode/tree/master/0004-median-of-two-sorted-arrays) |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/tanmaysehgal5577-cmyk/leatcode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0268-missing-number](https://github.com/tanmaysehgal5577-cmyk/leatcode/tree/master/0268-missing-number) |
 ## Divide and Conquer
 |  |
@@ -93,6 +95,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0027-remove-element](https://github.com/tanmaysehgal5577-cmyk/leatcode/tree/master/0027-remove-element) |
 | [0125-valid-palindrome](https://github.com/tanmaysehgal5577-cmyk/leatcode/tree/master/0125-valid-palindrome) |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/tanmaysehgal5577-cmyk/leatcode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0977-squares-of-a-sorted-array](https://github.com/tanmaysehgal5577-cmyk/leatcode/tree/master/0977-squares-of-a-sorted-array) |
 ## Heap (Priority Queue)
 |  |
