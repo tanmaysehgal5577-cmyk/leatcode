@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/tanmaysehgal5577-cmyk/leatcode/tree/master/0004-median-of-two-sorted-arrays) |
 | [0014-longest-common-prefix](https://github.com/tanmaysehgal5577-cmyk/leatcode/tree/master/0014-longest-common-prefix) |
+| [0015-3sum](https://github.com/tanmaysehgal5577-cmyk/leatcode/tree/master/0015-3sum) |
 | [0027-remove-element](https://github.com/tanmaysehgal5577-cmyk/leatcode/tree/master/0027-remove-element) |
 | [0036-valid-sudoku](https://github.com/tanmaysehgal5577-cmyk/leatcode/tree/master/0036-valid-sudoku) |
 | [0066-plus-one](https://github.com/tanmaysehgal5577-cmyk/leatcode/tree/master/0066-plus-one) |
@@ -54,6 +55,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0015-3sum](https://github.com/tanmaysehgal5577-cmyk/leatcode/tree/master/0015-3sum) |
 | [0215-kth-largest-element-in-an-array](https://github.com/tanmaysehgal5577-cmyk/leatcode/tree/master/0215-kth-largest-element-in-an-array) |
 | [0217-contains-duplicate](https://github.com/tanmaysehgal5577-cmyk/leatcode/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/tanmaysehgal5577-cmyk/leatcode/tree/master/0242-valid-anagram) |
@@ -93,6 +95,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0015-3sum](https://github.com/tanmaysehgal5577-cmyk/leatcode/tree/master/0015-3sum) |
 | [0027-remove-element](https://github.com/tanmaysehgal5577-cmyk/leatcode/tree/master/0027-remove-element) |
 | [0125-valid-palindrome](https://github.com/tanmaysehgal5577-cmyk/leatcode/tree/master/0125-valid-palindrome) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/tanmaysehgal5577-cmyk/leatcode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
