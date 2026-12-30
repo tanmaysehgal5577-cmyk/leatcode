@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0015-3sum](https://github.com/tanmaysehgal5577-cmyk/leatcode/tree/master/0015-3sum) |
 | [0027-remove-element](https://github.com/tanmaysehgal5577-cmyk/leatcode/tree/master/0027-remove-element) |
 | [0036-valid-sudoku](https://github.com/tanmaysehgal5577-cmyk/leatcode/tree/master/0036-valid-sudoku) |
+| [0042-trapping-rain-water](https://github.com/tanmaysehgal5577-cmyk/leatcode/tree/master/0042-trapping-rain-water) |
 | [0066-plus-one](https://github.com/tanmaysehgal5577-cmyk/leatcode/tree/master/0066-plus-one) |
 | [0128-longest-consecutive-sequence](https://github.com/tanmaysehgal5577-cmyk/leatcode/tree/master/0128-longest-consecutive-sequence) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/tanmaysehgal5577-cmyk/leatcode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
@@ -97,6 +98,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0015-3sum](https://github.com/tanmaysehgal5577-cmyk/leatcode/tree/master/0015-3sum) |
 | [0027-remove-element](https://github.com/tanmaysehgal5577-cmyk/leatcode/tree/master/0027-remove-element) |
+| [0042-trapping-rain-water](https://github.com/tanmaysehgal5577-cmyk/leatcode/tree/master/0042-trapping-rain-water) |
 | [0125-valid-palindrome](https://github.com/tanmaysehgal5577-cmyk/leatcode/tree/master/0125-valid-palindrome) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/tanmaysehgal5577-cmyk/leatcode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0977-squares-of-a-sorted-array](https://github.com/tanmaysehgal5577-cmyk/leatcode/tree/master/0977-squares-of-a-sorted-array) |
@@ -131,4 +133,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/tanmaysehgal5577-cmyk/leatcode/tree/master/0128-longest-consecutive-sequence) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0042-trapping-rain-water](https://github.com/tanmaysehgal5577-cmyk/leatcode/tree/master/0042-trapping-rain-water) |
+## Stack
+|  |
+| ------- |
+| [0042-trapping-rain-water](https://github.com/tanmaysehgal5577-cmyk/leatcode/tree/master/0042-trapping-rain-water) |
+## Monotonic Stack
+|  |
+| ------- |
+| [0042-trapping-rain-water](https://github.com/tanmaysehgal5577-cmyk/leatcode/tree/master/0042-trapping-rain-water) |
 <!---LeetCode Topics End-->
